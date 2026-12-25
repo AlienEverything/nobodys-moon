@@ -8,7 +8,7 @@ This page holds only the website and, under [Releases](../../releases), the setu
 
 ## Install
 
-The first version is not out yet. When it is, download `NobodysMoonSetup.exe` from the website and start it. It needs Windows 10 or 11 and a graphics card with DirectX 12.
+Download [NobodysMoonSetup.exe](https://github.com/AlienEverything/nobodys-moon/releases/latest/download/NobodysMoonSetup.exe) and start it. If Windows says it protected your PC, click "More info", then "Run anyway": it does not know new games yet. It needs Windows 10 or 11 and a graphics card with DirectX 12.
 
 ## Updates
 
