@@ -26,8 +26,8 @@ a { color: var(--ember); }
 .hero img { object-fit: cover; object-position: 62% 60%; }
 /* Only where the words stand, so they can be read over any crop. */
 .hero::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(to top, var(--soot), rgb(18 25 24 / .72) 26%, rgb(18 25 24 / 0) 68%); }
-.hero-words { position: relative; z-index: 1; padding: 30vh var(--side) clamp(2rem, 6vh, 4.5rem); }
-h1 { font-size: clamp(4rem, 14.5vw, 13.5rem); line-height: .88; letter-spacing: -.015em; margin-left: -.045em; }
+.hero-words { position: relative; z-index: 1; padding: 22vh var(--side) clamp(2rem, 6vh, 4.5rem); }
+h1 { font-size: clamp(3.75rem, min(12.6vw, 23vh), 12rem); line-height: .9; letter-spacing: -.015em; margin-left: -.03em; }
 .hero-words > p { margin-top: 1.5rem; font-size: clamp(1.15rem, 1.7vw, 1.45rem); line-height: 1.45; max-width: 34ch; }
 .hero-words > .soon { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin-top: 2rem; max-width: none; font-size: 1rem; }
 .button { display: inline-block; padding: .85rem 1.6rem; border-radius: 12px; background: var(--ember); color: #1a1206; font-weight: 600; text-decoration: none; transition: background-color .15s, transform .15s; }
