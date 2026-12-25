@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hushfall, a survival game on a wild moon</title>
+<meta name="description" content="Land on Ilun with nothing but your hands. Build a home by day. At night, stay quiet or stay in the light. Alone or with friends.">
+<meta name="theme-color" content="#121918">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hushfall">
+<meta property="og:description" content="A survival game on a wild moon. By day it is alive. At night, be quiet.">
+<meta property="og:image" content="https://alieneverything.github.io/hushfall/pictures/lake-1920.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#world">Skip to the game</a>
+
+<header class="hero">
+	<picture>
+		<source type="image/avif" srcset="pictures/lake-960.avif 960w, pictures/lake-1920.avif 1920w" sizes="100vw">
+		<img src="pictures/lake-1920.jpg" srcset="pictures/lake-960.jpg 960w, pictures/lake-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Evening on Ilun: dark trees with red leaves beside a still lake, clouds lit orange by the last sun.">
+	</picture>
+	<div class="hero-words">
+		<h1>Hushfall</h1>
+		<p>A survival game on a wild moon. By day it is alive. At night, be quiet.</p>
+		<!-- download -->
+		<p class="soon" id="download"><span class="button" aria-disabled="true">Download for Windows</span> <span>The first version is being packed. It will be right here.</span></p>
+		<!-- /download -->
+	</div>
+</header>
+
+<main>
+	<section class="landing" id="world">
+		<p>Your ship is gone. A lifeboat brings you down on Ilun, a moon that turns around a giant with rings. You start with your hands.</p>
+	</section>
+
+	<section class="wide">
+		<picture>
+			<source type="image/avif" srcset="pictures/forest-960.avif 960w, pictures/forest-1920.avif 1920w" sizes="100vw">
+			<img src="pictures/forest-1920.jpg" srcset="pictures/forest-960.jpg 960w, pictures/forest-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Eye level in Emberwood: thick trunks, red leaves, ferns and grass on the forest floor.">
+		</picture>
+		<div class="beside">
+			<h2>A world from a word</h2>
+			<p>Type any word and it becomes a world: six regions, rivers, mountains, seasons and weather. Every tree can be felled. The ground can be dug. What you change stays changed.</p>
+		</div>
+	</section>
+
+	<section class="split">
+		<div>
+			<h2>Houses that have to stand</h2>
+			<p>You build piece by piece, and every piece needs something to hold it. Build too high, or dig away the ground under a corner, and it comes down.</p>
+		</div>
+		<picture>
+			<source type="image/avif" srcset="pictures/house-960.avif 960w, pictures/house-1920.avif 1920w" sizes="(min-width: 900px) 62vw, 100vw">
+			<img src="pictures/house-1920.jpg" srcset="pictures/house-960.jpg 960w, pictures/house-1920.jpg 1920w" sizes="(min-width: 900px) 62vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A wooden house with two floors, built from single pieces, between the trees.">
+		</picture>
+	</section>
+
+	<section class="night" id="night">
+		<div class="dark">
+			<picture>
+				<source type="image/avif" srcset="pictures/night-960.avif 960w, pictures/night-1920.avif 1920w" sizes="100vw">
+				<img src="pictures/night-1920.jpg" srcset="pictures/night-960.jpg 960w, pictures/night-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Night in the forest. At the edge of the light stands the Hushling: tall, pale, without eyes, a fan of fine feathers around the opening where a face should be.">
+			</picture>
+		</div>
+		<div class="night-words">
+			<h2>Then the animals go silent. All at once.</h2>
+			<p>The Hushling has no eyes and makes no sound. It hunts what it hears. It will not step into your light, but it can wait longer than your lantern burns.</p>
+		</div>
+	</section>
+
+	<section class="facts" aria-labelledby="facts-title">
+		<h2 id="facts-title">What you do there</h2>
+		<dl>
+			<div><dt>Live</dt><dd>Hunger, thirst, cold and wounds matter. Sleep if you like.</dd></div>
+			<div><dt>Make</dt><dd>From cord and a stone knife to a workbench, a furnace and brass.</dd></div>
+			<div><dt>Learn</dt><dd>Skills are stars in the night sky. You light the ones you want.</dd></div>
+			<div><dt>Choose</dt><dd>Calm, fair or harsh, with a slider for everything in between.</dd></div>
+			<div><dt>Share</dt><dd>Host a world, join a friend, or keep a server open for all of you.</dd></div>
+			<div><dt>Return</dt><dd>Worlds save by themselves, every five minutes and when you leave.</dd></div>
+		</dl>
+	</section>
+
+	<section class="news" id="news" aria-labelledby="news-title">
+		<h2 id="news-title">What is new</h2>
+		<p class="lead">Hushfall is still being made. New versions reach you by themselves.</p>
+		<!-- updates -->
+		<details open>
+			<summary><h3>The night has teeth</h3> <span>Version 0.3, <time datetime="2026-12-25">25 December 2026</time></span></summary>
+			<div class="notes">
+				<p>Something out there hunts by ear. Stay quiet, or stay in the light.</p>
+				<div><h4>New</h4><ul><li>The Hushling: no eyes, no voice. It comes to noise, waits at the edge of your light and turns to dust at sunrise.</li><li>The Skitter, small and quick. Cut it up with a knife for meat, hide and bone.</li><li>Leather clothes and broth to make from what you hunt.</li></ul></div>
+				<div><h4>Better</h4><ul><li>Health and item slots are easy to read on bright ground.</li></ul></div>
+				<div><h4>Fixed</h4><ul><li>No more stutter when a creature comes near or an axe hits for the first time.</li></ul></div>
+			</div>
+		</details>
+		<details>
+			<summary><h3>Your world stays</h3> <span>Version 0.2, <time datetime="2026-12-25">25 December 2026</time></span></summary>
+			<div class="notes">
+				<p>Worlds are kept, and friends can come in.</p>
+				<div><h4>New</h4><ul><li>Worlds save by themselves every five minutes, when you sleep and when you leave.</li><li>Continue takes you straight back to your last world.</li><li>Host a world or join a friend by address, with chat and an optional password.</li><li>A server that stays open for your friends.</li></ul></div>
+				<div><h4>Better</h4><ul><li>A calm loading screen instead of a look under the ground.</li></ul></div>
+				<div><h4>Fixed</h4><ul><li>Rooms are no longer black by day.</li></ul></div>
+			</div>
+		</details>
+		<details>
+			<summary><h3>Landfall</h3> <span>Version 0.1, <time datetime="2026-12-25">25 December 2026</time></span></summary>
+			<div class="notes">
+				<p>The first steps on Ilun.</p>
+				<div><h4>New</h4><ul><li>A huge world made from a seed, with six regions, weather, seasons and a ringed giant in the sky.</li><li>Forests where every tree can be felled, and ground you can dig.</li><li>Houses from single pieces that need support, or come down.</li><li>Crafting, hunger, thirst, sleep and the Night Sky of skills.</li></ul></div>
+			</div>
+		</details>
+		<!-- /updates -->
+	</section>
+</main>
+
+<footer>
+	<p class="maker">Made by Alien</p>
+	<p>For Windows 10 and 11, with a graphics card that knows DirectX 12.</p>
+	<p class="fine">Hushfall uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved. Fonts: Marcellus and Hanken Grotesk, SIL Open Font License.</p>
+</footer>
+<script src="lantern.js" defer></script>
+</body>
+</html>

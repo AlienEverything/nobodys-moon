@@ -1,0 +1,94 @@
+@font-face { font-family: Marcellus; src: url(fonts/Marcellus-Regular.ttf) format("truetype"); font-display: swap; }
+@font-face { font-family: Hanken; font-weight: 500; src: url(fonts/HankenGrotesk-Medium.ttf) format("truetype"); font-display: swap; }
+@font-face { font-family: Hanken; font-weight: 600; src: url(fonts/HankenGrotesk-SemiBold.ttf) format("truetype"); font-display: swap; }
+
+:root {
+	color-scheme: dark;
+	--soot: #121918; --cloth: #1b2322; --bone: #e8e1d0; --ash: #a9b5b0; --ember: #eba24c;
+	--side: clamp(1.25rem, 6vw, 7rem);
+	--gap: clamp(5rem, 13vw, 11rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--soot); color: var(--bone); font: 500 1.0625rem/1.65 Hanken, system-ui, sans-serif; overflow-wrap: break-word; }
+img { display: block; width: 100%; height: auto; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+h1, h2 { font-family: Marcellus, Georgia, serif; font-weight: 400; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.4vw, 3.5rem); line-height: 1.1; }
+p { text-wrap: pretty; max-width: 58ch; }
+a { color: var(--ember); }
+:focus-visible { outline: 2px solid var(--ember); outline-offset: 4px; border-radius: 4px; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 3; padding: .6rem 1rem; background: var(--soot); }
+.skip:focus { top: 1rem; }
+
+.hero { position: relative; display: grid; align-items: end; min-height: 100svh; isolation: isolate; }
+.hero picture, .hero img { position: absolute; inset: 0; height: 100%; }
+.hero img { object-fit: cover; object-position: 62% 60%; }
+/* Only where the words stand, so they can be read over any crop. */
+.hero::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(to top, var(--soot), rgb(18 25 24 / .72) 26%, rgb(18 25 24 / 0) 68%); }
+.hero-words { position: relative; z-index: 1; padding: 30vh var(--side) clamp(2rem, 6vh, 4.5rem); }
+h1 { font-size: clamp(4rem, 14.5vw, 13.5rem); line-height: .88; letter-spacing: -.015em; margin-left: -.045em; }
+.hero-words > p { margin-top: 1.5rem; font-size: clamp(1.15rem, 1.7vw, 1.45rem); line-height: 1.45; max-width: 34ch; }
+.hero-words > .soon { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin-top: 2rem; max-width: none; font-size: 1rem; }
+.button { display: inline-block; padding: .85rem 1.6rem; border-radius: 12px; background: var(--ember); color: #1a1206; font-weight: 600; text-decoration: none; transition: background-color .15s, transform .15s; }
+.button[aria-disabled] { background: none; color: var(--bone); box-shadow: inset 0 0 0 1.5px rgb(232 225 208 / .45); }
+a.button:active { transform: scale(.98); }
+@media (hover: hover) { a.button:hover { background: #f6b968; } }
+
+.landing { padding: var(--gap) var(--side); }
+.landing p { font: 400 clamp(1.7rem, 3.9vw, 3.25rem)/1.24 Marcellus, Georgia, serif; max-width: 25ch; margin-left: auto; margin-right: clamp(0rem, 10vw, 12rem); }
+
+.wide img { max-height: 92svh; object-fit: cover; }
+.beside { display: grid; gap: 1.25rem clamp(2rem, 8vw, 8rem); padding: clamp(2rem, 4vw, 3.5rem) var(--side) var(--gap); }
+.split { display: grid; gap: 2.5rem; padding-bottom: var(--gap); }
+.split > div { padding: 0 var(--side); }
+.split p, .night-words p { margin-top: 1.25rem; }
+@media (min-width: 900px) {
+	.beside { grid-template-columns: 1fr 1fr; }
+	.split { grid-template-columns: 38fr 62fr; align-items: end; }
+	.split > div { padding-right: 3rem; }
+	.split img { border-radius: 22px 0 0 22px; }
+}
+
+.night { position: relative; background: #050707; min-height: 100svh; display: grid; align-items: end; overflow: clip; isolation: isolate; touch-action: pan-y; }
+.night picture, .night img { position: absolute; inset: 0; height: 100%; }
+.night img { object-fit: cover; object-position: 54% 40%; }
+.night::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(to top, #050707 4%, rgb(5 7 7 / .75) 24%, rgb(5 7 7 / 0) 55%); pointer-events: none; }
+/* With the script the cursor carries the lantern; without it one simply sees the picture. */
+.lit .dark { position: absolute; inset: 0; opacity: var(--burn, 1);
+	mask-image: radial-gradient(circle clamp(11rem, 25vw, 24rem) at var(--x, 24%) var(--y, 44%), #000 18%, rgb(0 0 0 / .55) 52%, rgb(0 0 0 / .07) 100%); }
+.lit::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; mix-blend-mode: soft-light; opacity: .8;
+	background: radial-gradient(circle clamp(11rem, 25vw, 24rem) at var(--x, 24%) var(--y, 44%), #ffb45c, rgb(255 180 92 / 0)); }
+.night-words { position: relative; z-index: 2; padding: 55vh var(--side) clamp(3rem, 8vh, 6rem); }
+.night-words h2 { max-width: 17ch; }
+
+.facts, .news { padding: var(--gap) var(--side) 0; }
+.facts dl { display: grid; gap: 2.25rem clamp(2rem, 7vw, 7rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
+.facts dt { font: 400 1.6rem/1.2 Marcellus, Georgia, serif; color: var(--ember); }
+.facts dd { margin-top: .5rem; max-width: 36ch; }
+@media (min-width: 640px) { .facts dl { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .facts dl { grid-template-columns: repeat(3, 1fr); } }
+
+.news .lead { margin-top: 1.25rem; color: var(--ash); }
+.news details { border-top: 1px solid rgb(232 225 208 / .16); max-width: 60rem; }
+.news details:first-of-type { margin-top: 3rem; }
+.news details:last-of-type { border-bottom: 1px solid rgb(232 225 208 / .16); }
+.news summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; padding: 1.35rem 0; cursor: pointer; list-style: none; }
+.news summary::-webkit-details-marker { display: none; }
+.news summary h3 { font: 400 1.6rem/1.2 Marcellus, Georgia, serif; }
+.news summary span { color: var(--ash); font-size: .95rem; }
+.news summary::after { content: "Show"; margin-left: auto; color: var(--ember); font-size: .95rem; }
+.news details[open] summary::after { content: "Hide"; }
+@media (max-width: 40rem) { .news summary { display: grid; grid-template-columns: 1fr auto; } .news summary h3 { grid-column: 1 / -1; } }
+.notes { display: grid; gap: 1.5rem; padding: 0 0 2.25rem; }
+.notes h4 { margin: 0 0 .5rem; color: var(--ember); font-size: 1rem; font-weight: 600; }
+.notes ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .5rem; max-width: 62ch; }
+
+footer { display: grid; gap: .75rem; padding: var(--gap) var(--side) 3rem; color: var(--ash); }
+.maker { font: 400 clamp(2rem, 4.4vw, 3.5rem)/1.1 Marcellus, Georgia, serif; color: var(--bone); }
+.fine { margin-top: 2rem; font-size: .85rem; line-height: 1.6; max-width: 80ch; }
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	*, *::before, *::after { transition: none !important; }
+}
